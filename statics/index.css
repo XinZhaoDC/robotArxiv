@@ -186,6 +186,36 @@ body {
     color: var(--icons-hover);
 }
 
+.paper-filter {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.6rem;
+    padding-bottom: 1.2rem;
+    font-size: var(--font-size-m);
+}
+
+.paper-filter[hidden] {
+    display: none;
+}
+
+.paper-filter label {
+    cursor: pointer;
+}
+
+.paper-filter select {
+    color: var(--header-title);
+    background: var(--day-container);
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    font: inherit;
+    padding: 0.2em 0.35em;
+}
+
+#paper-count {
+    font-size: var(--font-size-s);
+}
+
 .day-container {
     padding: 16px 16px 16px 16px;
     background: var(--day-container);
@@ -318,6 +348,24 @@ footer {
 .article-expander-title {
     font-size: var(--font-size-m);
     font-weight: 600;
+}
+
+.paper-topics,
+.paper-author-badge {
+    display: inline-block;
+    margin-inline-start: 0.4em;
+    font-size: var(--font-size-s);
+    font-weight: 400;
+}
+
+.paper-topics,
+.author-name-only {
+    color: var(--article-summary-color);
+}
+
+.author-name-only {
+    text-decoration: underline dotted;
+    text-underline-offset: 0.2em;
 }
 
 .article-expander-title:hover {
